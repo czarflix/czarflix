@@ -2,15 +2,15 @@
 
 GenAI & Data Engineer focused on Python, SQL, retrieval-augmented generation, GraphRAG, agentic systems, evaluation, FastAPI, and secure cloud APIs.
 
-I like systems that make their evidence visible: bounded tools, reproducible fixtures, citations, explicit abstention, and honest maturity labels.
+I build systems where retrieval, tool calls, and generated answers can be traced to their inputs, with narrowly scoped tools, reproducible test fixtures, citations, and explicit handling for missing evidence.
 
 ## Selected work
 
-- [AirOps Evidence Analyst](https://github.com/czarflix/airops-evidence-analyst) — deterministic operational analytics vertical slice with read-only SQL, hybrid retrieval, citations, traces, and an offline evaluation over synthetic data.
-- [VoiceGauntlet](https://github.com/czarflix/voicegauntlet) — QA and red-team lab for voice agents with explicit simulation/live/replay evidence boundaries.
-- [Practicer](https://github.com/czarflix/practicer) — React + Supabase practice platform with a runner-service prototype; documents resource limits and the remaining sandbox boundary.
-- [Switchboard Market Ops](https://github.com/czarflix/switchboard-market-ops) — evidence-backed sourcing workflow; public hosted review keeps outbound calling policy-safe.
-- [ReasonedAI case study](https://github.com/czarflix/reasonedai-case-study) — sanitized GraphRAG architecture and evaluation design from a private academic project; no private source or credentials published.
+- [Operations Evidence Analyst](https://github.com/czarflix/operations-evidence-analyst) — operational analytics service over synthetic data, with read-only SQL, hybrid retrieval, citations, traces, and offline evaluation.
+- [VoiceGauntlet](https://github.com/czarflix/voicegauntlet) — QA and red-team lab for voice agents with separate simulation, live-call, and replay test modes.
+- [Practicer](https://github.com/czarflix/practicer) — React + Supabase practice platform with a prototype code runner; its documentation identifies resource limits and work still required for strong isolation.
+- [Switchboard Market Ops](https://github.com/czarflix/switchboard-market-ops) — market-sourcing workflow with source-linked recommendations and explicit controls around outbound calling.
+- [ReasonedAI GraphRAG](https://github.com/czarflix/reasonedai-graphrag) — architecture and evaluation documentation derived from a private academic GraphRAG project; the public repository has no application source, live endpoint, or current benchmark.
 
 ## Verified open-source contributions
 
@@ -18,4 +18,4 @@ Merged contributions include work in [FreeCAD](https://github.com/FreeCAD/FreeCA
 
 ## Current direction
 
-Building portfolio-grade GenAI/data systems where retrieval, tool use, safety boundaries, evaluation, and deployment claims can be inspected rather than assumed.
+Currently building GenAI and data systems around hybrid retrieval, bounded tool use, evaluation datasets, and secure cloud APIs.
